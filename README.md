@@ -345,16 +345,3 @@ Create a README.md in English and Spanish explaining:
 - Limitations.
 - Future improvements.
 
-## 10. Important implementation instructions
-
-Build the complete working application, not just a visual mockup.
-
-Prioritize a functional first version with the core educational sections and a properly structured Claude integration.
-
-If credentials or external data are missing, create a clearly labeled setup state rather than inventing results.
-
-Do not invent the fifth wellness device.
-
-Do not add medical claims, fabricated scientific references or fake testimonials.
-
-Keep the code organized, readable and maintainable.
